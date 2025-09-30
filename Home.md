@@ -2,10 +2,10 @@
 
 Welcome to the Atlassian: Jira, Rovo Dev, Bitbucket wiki! 
 
-### For admins: Enabling Rovo Dev in IDE
+# For admins: Enabling Rovo Dev in IDE
 Please follow <INSERT_LINK> to set up Rovo Dev Agents. 
 
-### For users Getting Started 
+# For users Getting Started 
 ## Jira
 1. Install the extension 
 2. Authenticate Jira
@@ -22,7 +22,7 @@ Please follow <INSERT_LINK> to set up Rovo Dev Agents.
 2. Authenticate Bitbucket 
 3. Create / View / Review PRs
 
-### Troubleshooting
+# Troubleshooting
 ## Jira 
 
 ## Rovo Dev 
@@ -32,7 +32,7 @@ Please follow <INSERT_LINK> to set up Rovo Dev Agents.
 ## Bug Reporting 
 
 
-### Best Practices & Tips 
+# Best Practices & Tips 
 ## Going YOLO 
 
 ## When to start a new session 

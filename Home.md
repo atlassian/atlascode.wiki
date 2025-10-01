@@ -1,6 +1,4 @@
-# [UNDER CONSTRUCTION] 
-
-Welcome to the Atlassian IDE extensions wiki! 
+# Welcome to the Atlassian IDE extensions wiki! 
 
 ## Navigation
 

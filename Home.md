@@ -1,16 +1,16 @@
 # [UNDER CONSTRUCTION] 
 
-Welcome to the Atlassian: Jira, Rovo Dev, Bitbucket wiki! 
+Welcome to the Atlassian IDE extensions wiki! 
 
-# For admins: Enabling Rovo Dev in IDE
-Please follow <INSERT_LINK , should be same as this internal link https://hello.atlassian.net/wiki/spaces/AIDO/pages/5876331328/Turn+Rovo+Dev+features+on+and+off+for+your+site+NEW ) to set up Rovo Dev Agents. 
+# For Admins: Enable Rovo Dev
+Follow <INSERT_LINK , should be same as this internal link https://hello.atlassian.net/wiki/spaces/AIDO/pages/5876331328/Turn+Rovo+Dev+features+on+and+off+for+your+site+NEW ) to enable Rovo Dev. 
 
-# For users Getting Started 
+# Getting Started 
 ## Jira
-1. Install the extension 
-2. Authenticate Jira. Note: you may be asked for a site at this point. You can find your site by looking at one of your recents Jiras. For example, a recent Jira for me is `https://mysite.atlassian.net/browse/JIRA-1111`. So, my site is mysite.atlassian.net
-3. Create / Open a Jira 
-4. Start work. Transition your ticket, create a branch, and optionally, start with Rovo Dev -- All in one move. 
+1. Install the extension
+2. Authenticate with your Jira site (e.g., `mysite.atlassian.net` from `https://mysite.atlassian.net/browse/JIRA-1111`)
+3. Create or open a Jira issue
+4. Start work: transition ticket, create branch, and optionally start Rovo Dev 
 
 <img width="700" height="180" alt="image" src="https://github.com/user-attachments/assets/7cd61186-f2ea-4ce5-923b-0c14ae5beeb1" />
 <br> 
@@ -22,8 +22,8 @@ Please follow <INSERT_LINK , should be same as this internal link https://hello.
 
 
 ## Rovo Dev 
-1. Install the extension 
-2. Authenticate Rovo with an API Token 
+1. Install the extension
+2. Authenticate Rovo Dev with an API token
 3. Chat with Rovo Dev
 
 <img width="700" height="180" alt="image" src="https://github.com/user-attachments/assets/7cd61186-f2ea-4ce5-923b-0c14ae5beeb1" />
@@ -33,9 +33,9 @@ Please follow <INSERT_LINK , should be same as this internal link https://hello.
 
 
 ## Bitbucket 
-1. Install the extension 
-2. Authenticate Bitbucket 
-3. Create / View / Review PRs
+1. Install the extension
+2. Authenticate with Bitbucket
+3. Create, view, and review PRs
 
 <img width="700" height="180" alt="image" src="https://github.com/user-attachments/assets/7cd61186-f2ea-4ce5-923b-0c14ae5beeb1" />
 <br>
@@ -44,29 +44,29 @@ Please follow <INSERT_LINK , should be same as this internal link https://hello.
 
 # Troubleshooting
 ## Jira 
-1. My list of Jiras are stuck a loading state -> Reload your IDE. Re-authenticate.  
+1. Issues stuck loading → Reload IDE and re-authenticate
 
 ## Rovo Dev 
-1. My Rovo Dev won't start up successfully -> Reload your IDE. Re-authenticate.  
+1. Won't start → Reload IDE and re-authenticate
 
 ## Bitbucket 
-1. My list of PRs won't load -> Confirm you are in a Bitbucket repo (git remote -v). Restart your IDE. Re-authenticate
+1. PRs won't load → Confirm you're in a Bitbucket repo (`git remote -v`), Confirm your on VPN (if company uses VPN), then reload IDE and re-authenticate
 
 ## How to:
 ### Reload IDE 
-1. Open the command pallete
-2. Type in "Reload" 
-3. Click the "Developer: Reload Window" option 
+1. Open command palette
+2. Type "Reload"
+3. Select "Developer: Reload Window" 
 
 <img width="350" height="90" alt="image" src="https://github.com/user-attachments/assets/c35959e9-7c5d-42bf-aa54-797357c71acd" />
 
 ### Re-authenticate
-1. Open the command palette 
-2. Type in "Settings" 
-3. Click on "Atlassian: Open Settings" 
-4. Navigate to the correct product area. Jira & Rovo Dev can both be found under the Jira tab 
+1. Open command palette
+2. Type "Settings"
+3. Select "Atlassian: Open Settings"
+4. Go to the product tab (Jira for both Jira & Rovo Dev)
 5. Click Logout
-6. Log back in. Note: for Rovo Dev, you want to log back in with an API token 
+6. Log back in (use API token for Rovo Dev) 
 
 
 <img width="350" height="69" alt="image" src="https://github.com/user-attachments/assets/68518533-05ad-4b73-a1aa-5ca108d22df7" />
@@ -88,31 +88,31 @@ https://github.com/atlassian/atlascode/issues/new/choose
 
 
 ## When to start a new session 
-Start a new session if the current sessions context will not help Rovo Dev complete the next task. 
+Start a new session when the current context won't help with your next task. 
 
 <img width="350" height="248" alt="image" src="https://github.com/user-attachments/assets/3982d7d1-1a73-443c-9ca7-aaaebff5771e" />
 
 ## When to prune
-Prune the conversation if Rovo Dev is starting to loose context in the current conversation. 
-/prune: Reduce the token size of the current session's message history while retaining context.
+Prune when Rovo Dev starts to lose context in the conversation.
+`/prune`: Reduces message history while retaining context.
 
 <img width="350" height="127" alt="image" src="https://github.com/user-attachments/assets/423b2743-c5bd-40d1-b334-b3b2877cca35" />
 
 
 
-## Memory: Creating guidelines & preferences for Rovo Dev 
+## Memory: Guidelines & Preferences for Rovo Dev 
 
-**Using Rovo Dev to generate a memory**
+**Generate memory with Rovo Dev**
 
 <img width="350" height="306" alt="image" src="https://github.com/user-attachments/assets/cfe754f1-b6d5-4a9d-9d70-7cf1b840c243" />
 
-**Manual viewing/editing of the memory**
+**Manual memory editing**
 
 <img width="350" height="140" alt="image" src="https://github.com/user-attachments/assets/78277316-0df8-452d-ae21-173751a35dbd" />
 
-For more info about how Rovo Dev manages memory, see <INSERT LINK , should be same as this internal link https://hello.atlassian.net/wiki/spaces/AIDO/pages/5769592103/Use+memory+in+Rovo+Dev+CLI ) 
+For more info on memory management, see <INSERT LINK , should be same as this internal link https://hello.atlassian.net/wiki/spaces/AIDO/pages/5769592103/Use+memory+in+Rovo+Dev+CLI ) 
 
-## Moving Rovo Dev to the right hand panel in VS Code 
+## Moving Rovo Dev to the right panel in VS Code 
 
 
 ## Rovo Dev Settings 

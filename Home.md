@@ -1,5 +1,8 @@
 # Welcome to the Atlassian IDE extensions wiki! 
 
+Install the extension here: https://marketplace.visualstudio.com/items?itemName=Atlassian.atlascode&ssr=false#overview 
+
+
 ## Navigation
 
 - [For Admins: Enable Rovo Dev](For%20Admins%20Enable%20Rovo%20Dev.md)

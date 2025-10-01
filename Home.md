@@ -8,20 +8,39 @@ Please follow <INSERT_LINK , should be same as this internal link https://hello.
 # For users Getting Started 
 ## Jira
 1. Install the extension 
-2. Authenticate Jira
+2. Authenticate Jira. Note: you may be asked for a site at this point. You can find your site by looking at one of your recents Jiras. For example, a recent Jira for me is `https://mysite.atlassian.net/browse/JIRA-1111`. So, my site is mysite.atlassian.net
 3. Create / Open a Jira 
-4. Start work
+4. Start work. Transition your ticket, create a branch, and optionally, start with Rovo Dev -- All in one move. 
+
+<img width="700" height="180" alt="image" src="https://github.com/user-attachments/assets/7cd61186-f2ea-4ce5-923b-0c14ae5beeb1" />
+<br> 
+<img width="700" height="308" alt="image" src="https://github.com/user-attachments/assets/48427251-a627-44a7-98fb-d792182b3d61" />
+<br> 
+<img width="700" height="779" alt="image" src="https://github.com/user-attachments/assets/a1c57b8a-eb9c-40e9-9fe2-d7aa6a7a3462" />
+<br> 
+<img width="700" height="114" alt="image" src="https://github.com/user-attachments/assets/15b5fe71-6073-4ab8-a5e1-26e5e54b6242" />
+
 
 ## Rovo Dev 
 1. Install the extension 
-2. Authenticate Rovo
-3. Start work with Rovo Dev 
-4. Or chat directly with Rovo Dev
+2. Authenticate Rovo with an API Token 
+3. Chat with Rovo Dev
+
+<img width="700" height="180" alt="image" src="https://github.com/user-attachments/assets/7cd61186-f2ea-4ce5-923b-0c14ae5beeb1" />
+<br> 
+<img width="700" height="326" alt="image" src="https://github.com/user-attachments/assets/e24d80ca-6d53-4ebb-b4e5-365ca3259d21" />
+
+
 
 ## Bitbucket 
 1. Install the extension 
 2. Authenticate Bitbucket 
 3. Create / View / Review PRs
+
+<img width="700" height="180" alt="image" src="https://github.com/user-attachments/assets/7cd61186-f2ea-4ce5-923b-0c14ae5beeb1" />
+<br>
+<img width="700" height="374" alt="image" src="https://github.com/user-attachments/assets/ba56574c-1375-4652-968f-ae775c35a5c8" />
+
 
 # Troubleshooting
 ## Jira 

@@ -31,6 +31,7 @@ Prune when Rovo Dev loses context in the conversation.
 For more info on memory management, see <INSERT LINK , should be same as this internal link https://hello.atlassian.net/wiki/spaces/AIDO/pages/5769592103/Use+memory+in+Rovo+Dev+CLI ) 
 
 ## Moving Rovo Dev to the right panel in VS Code 
+You can drag and drop the Rovo Dev icon into the right hand panel in VS Code. 
 
 
 ## Rovo Dev Settings 

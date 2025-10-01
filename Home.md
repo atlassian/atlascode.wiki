@@ -61,13 +61,12 @@ Please follow <INSERT_LINK , should be same as this internal link https://hello.
 <img width="350" height="90" alt="image" src="https://github.com/user-attachments/assets/c35959e9-7c5d-42bf-aa54-797357c71acd" />
 
 ### Re-authenticate
-1. Open the command pallete 
+1. Open the command palette 
 2. Type in "Settings" 
 3. Click on "Atlassian: Open Settings" 
-4. Naviagate to the correct product area. Jira & Rovo Dev can both be found under the Jira tab 
+4. Navigate to the correct product area. Jira & Rovo Dev can both be found under the Jira tab 
 5. Click Logout
 6. Log back in. Note: for Rovo Dev, you want to log back in with an API token 
-
 
 
 <img width="350" height="69" alt="image" src="https://github.com/user-attachments/assets/68518533-05ad-4b73-a1aa-5ca108d22df7" />
@@ -75,10 +74,6 @@ Please follow <INSERT_LINK , should be same as this internal link https://hello.
 <img width="350" height="181" alt="image" src="https://github.com/user-attachments/assets/fab84af0-cd60-4ceb-b405-df3f4f148e30" />
 <br>
 <img width="350" height="165" alt="image" src="https://github.com/user-attachments/assets/82d6c63a-5dd6-4552-866e-47a6688c2acc" />
-
-#### Jira 
-#### Rovo Dev 
-#### Bitbucket 
 
 ## Bug Reporting 
 https://github.com/atlassian/atlascode/issues/new/choose

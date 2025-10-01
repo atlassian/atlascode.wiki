@@ -1,4 +1,3 @@
-# Best Practices & Tips 
 ## Going YOLO 
 
 <img width="350" height="128" alt="Screenshot 2025-09-30 at 2 24 17 PM" src="https://github.com/user-attachments/assets/193dc198-7953-435e-8e49-cf4ba219bcd6" />

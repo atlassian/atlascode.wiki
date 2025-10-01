@@ -1,4 +1,3 @@
-# Getting Started 
 ## Jira
 1. Install the extension
 2. Authenticate with your Jira site (e.g., `mysite.atlassian.net` from `https://mysite.atlassian.net/browse/JIRA-1111`)

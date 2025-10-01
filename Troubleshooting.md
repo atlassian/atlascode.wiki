@@ -1,4 +1,3 @@
-# Troubleshooting
 ## Jira 
 1. Issues stuck loading → Reload IDE and re-authenticate
 

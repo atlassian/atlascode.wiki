@@ -1,1 +1,0 @@
-Follow <INSERT_LINK , should be same as this internal link https://hello.atlassian.net/wiki/spaces/AIDO/pages/5876331328/Turn+Rovo+Dev+features+on+and+off+for+your+site+NEW ) to enable Rovo Dev.

@@ -2,7 +2,10 @@
 1. Issues stuck loading → Reload IDE and re-authenticate
 
 ## Rovo Dev 
-1. Won't start → Reload IDE and re-authenticate
+1. View Rovo Dev tool output → In the command pallete: "Rovo Dev: Show in Terminal"
+2. View Rovo Dev health check → In User settings, turn on "Atlascode › Rovodev: Debug Panel Enabled" 
+3. View Extension general debug output → In user settings, set "Atlascode: Output Level" to "Debug" 
+2. Won't start → Reload IDE and re-authenticate
 
 ## Bitbucket 
 1. PRs won't load → Confirm you're in a Bitbucket repo (`git remote -v`), then reload IDE and re-authenticate

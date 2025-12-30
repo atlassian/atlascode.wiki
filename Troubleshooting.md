@@ -9,7 +9,7 @@
 
 ## Bitbucket 
 1. PRs won't load → Confirm you're in a Bitbucket repo (`git remote -v`), then reload IDE and re-authenticate
-If you use Cursor with git worktree you may need to enable auto repository detection: in Cursor go to VS Code settings (cmd + ,) and set git.autoRepositoryDetection as true, then restart Cursor.
+2. If you use Cursor with git worktree you may need to enable auto repository detection: in Cursor go to VS Code settings (cmd + ,) and set git.autoRepositoryDetection as true, then restart Cursor.
 
 ## How to:
 ### Reload IDE 

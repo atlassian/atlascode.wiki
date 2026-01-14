@@ -36,4 +36,8 @@ You can drag and drop the Rovo Dev icon into the right hand panel in VS Code.
 
 ## Rovo Dev Settings 
 
-<Insert link, https://hello.atlassian.net/wiki/spaces/AIDO/pages/5769622584/Manage+Rovo+Dev+CLI+settings > 
+How to get to settings easily: 
+
+<img width="615" height="235" alt="image" src="https://github.com/user-attachments/assets/0f097131-73c2-49a3-b70c-db0469443c0a" />
+
+Docs on the settings: https://support.atlassian.com/rovo/docs/manage-rovo-dev-cli-settings/
